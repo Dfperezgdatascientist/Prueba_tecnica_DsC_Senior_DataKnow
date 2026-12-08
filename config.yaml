@@ -1,0 +1,31 @@
+paths:
+  raw: data/raw
+  outputs: outputs
+  knowledge: knowledge
+  index: outputs/vector_index.npz
+  log: logs/app.log
+  memory: outputs/memory.json
+data:
+  materials: [X, Y, Z]
+  equipments: [Equipo1, Equipo2]
+  spike_threshold: 0.08      # salto diario que se revierte al día siguiente
+modeling:
+  cv_splits: 8
+  parsimony_tolerance: 0.01  # se prefiere el modelo más simple dentro de +1% del mejor error
+forecast:
+  horizon_months: 12
+  backtest_start: "2017-01-01"
+  improvement_required: 0.02 # un método complejo debe mejorar 2% al ingenuo
+  n_simulations: 20000
+  block_length: 6
+  seed: 42
+rag:
+  chunk_size: 700
+  chunk_overlap: 120
+  top_k: 4
+llm:
+  provider: auto             # auto | anthropic | offline
+  model: claude-sonnet-5-5
+  max_tokens: 1500
+  max_tool_rounds: 6
+  web_search: true           # solo con proveedor anthropic

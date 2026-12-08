@@ -1,0 +1,15 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Agente de costos</title><style>
+body{font:15px system-ui;max-width:780px;margin:auto;padding:16px;background:#f6f7f9;color:#18202b}
+#log div{white-space:pre-wrap;padding:10px 14px;border-radius:10px;margin:8px 0;background:#fff}
+#log .u{background:#dcebff}small{color:#667}form{display:flex;gap:8px}input{flex:1;padding:10px;min-width:0}button{padding:10px 18px}
+</style></head><body><h2>Agente de costos de equipos</h2>
+<small>Ej.: «Proyección del equipo 2 a 6 meses» · «¿Qué pasa con el equipo 1 si sube Y 10%?» · «Me cotizan 480 el equipo 1»</small>
+<div id="log"></div><form id="f"><input id="q" placeholder="Pregunta" required><input id="k" type="password" placeholder="API key (si aplica)" style="flex:0 1 150px"><button>Enviar</button></form>
+<script>
+const sid=Math.random().toString(36).slice(2,10),log=document.getElementById('log');
+function add(t,c){const d=document.createElement('div');d.textContent=t;d.className=c;log.appendChild(d);d.scrollIntoView()}
+document.getElementById('f').onsubmit=async e=>{e.preventDefault();const q=document.getElementById('q');const p=q.value;q.value='';add(p,'u');
+try{const r=await fetch('/ask',{method:'POST',headers:{'Content-Type':'application/json','X-API-Key':document.getElementById('k').value},body:JSON.stringify({pregunta:p,sesion:sid})});
+const j=await r.json();if(!r.ok)throw new Error(JSON.stringify(j.detail));add(j.respuesta+'\n\n['+j.motor+' · '+j.pasos.map(s=>s.herramienta).join(', ')+']','a')}catch(err){add('Error: '+err.message,'a')}}
+</script></body></html>

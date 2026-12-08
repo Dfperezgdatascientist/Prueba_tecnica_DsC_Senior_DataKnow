@@ -1,0 +1,15 @@
+features,n_features,rmse,mae,mape,target
+"['Price_X', 'Price_Y']",2,8.10895,6.83074,1.51436,Price_Equipo1
+"['Price_X', 'Price_Y', 'Price_Z']",3,8.11719,6.83247,1.51456,Price_Equipo1
+['Price_Y'],1,10.3702,8.44765,1.98679,Price_Equipo1
+"['Price_Y', 'Price_Z']",2,10.5951,8.6317,2.03906,Price_Equipo1
+['Price_Z'],1,74.7985,54.8889,13.9898,Price_Equipo1
+"['Price_X', 'Price_Z']",2,88.5286,69.7964,16.7063,Price_Equipo1
+['Price_X'],1,125.995,95.3961,22.5693,Price_Equipo1
+"['Price_X', 'Price_Y', 'Price_Z']",3,15.5691,13.1703,1.50362,Price_Equipo2
+"['Price_Y', 'Price_Z']",2,19.1904,15.7575,1.84011,Price_Equipo2
+['Price_Z'],1,37.6876,28.1723,3.37467,Price_Equipo2
+"['Price_X', 'Price_Z']",2,40.7576,32.0621,3.74071,Price_Equipo2
+['Price_Y'],1,82.8221,65.0307,7.52124,Price_Equipo2
+"['Price_X', 'Price_Y']",2,105.004,83.1982,9.66317,Price_Equipo2
+['Price_X'],1,184.341,146.241,16.3326,Price_Equipo2

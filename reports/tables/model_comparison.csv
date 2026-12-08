@@ -1,0 +1,11 @@
+model,rmse,mae,mape,target
+Lineal (variables seleccionadas),8.10895,6.83074,1.51436,Price_Equipo1
+"Lineal (X, Y, Z)",8.11719,6.83247,1.51456,Price_Equipo1
+Lasso,8.13141,6.8458,1.52098,Price_Equipo1
+Random Forest,53.2518,26.1503,7.56149,Price_Equipo1
+Gradient Boosting,53.8531,26.6293,7.67105,Price_Equipo1
+Lineal (variables seleccionadas),15.5691,13.1703,1.50362,Price_Equipo2
+"Lineal (X, Y, Z)",15.5691,13.1703,1.50362,Price_Equipo2
+Lasso,15.593,13.1906,1.50689,Price_Equipo2
+Gradient Boosting,51.9186,32.6831,3.94948,Price_Equipo2
+Random Forest,52.0286,33.1732,4.05419,Price_Equipo2

@@ -1,0 +1,13 @@
+target,view,feature,coef,ci_low,ci_high,p_value
+Price_Equipo1,niveles,Price_X,0.198712,0.185075,0.212348,2.1301e-179
+Price_Equipo1,niveles,Price_Y,0.800322,0.796104,0.80454,0
+Price_Equipo1,niveles,Price_Z,9.91515e-07,-0.00157951,0.0015815,0.999019
+Price_Equipo1,cambios diarios,Price_X,0.276475,0.00234353,0.550606,0.0480733
+Price_Equipo1,cambios diarios,Price_Y,0.793896,0.733782,0.854009,9.95295e-148
+Price_Equipo1,cambios diarios,Price_Z,-0.012693,-0.0270067,0.00162072,0.0822036
+Price_Equipo2,niveles,Price_X,0.333284,0.312947,0.353622,2.3759e-226
+Price_Equipo2,niveles,Price_Y,0.336248,0.329857,0.342639,0
+Price_Equipo2,niveles,Price_Z,0.331756,0.329064,0.334448,0
+Price_Equipo2,cambios diarios,Price_X,-0.0296513,-0.564903,0.5056,0.913539
+Price_Equipo2,cambios diarios,Price_Y,0.303612,0.172393,0.434831,5.76193e-06
+Price_Equipo2,cambios diarios,Price_Z,0.336567,0.305222,0.367912,2.52974e-98
