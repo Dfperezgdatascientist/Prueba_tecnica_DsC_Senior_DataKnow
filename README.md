@@ -1,5 +1,4 @@
-<img src="
-./imagenes/dataknow.png" width="350" height="150" />
+<img src="./imagenes/dataknow.png" width="350" height="150" />
 
 <div style="text-align: justify">
 
